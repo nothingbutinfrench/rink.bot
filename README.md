@@ -7,7 +7,7 @@ Autonomous systems for ice rink operations. Founded June 2026
 rink.bot is an independent robotics development project exploring autonomous systems for ice rink maintenance, surface analysis, and facility operations. Current work is centered on a compact mobile platform for ice navigation, spatial data collection, and repeatable ice-depth measurements.
 
 <p align="center">
-  <img src="prototype-01.jpg" alt="First-generation rink.bot mobile platform undergoing bench development" width="350">
+  <img src="assets/prototype-01.jpg" alt="First-generation rink.bot mobile platform undergoing bench development" width="350">
 </p>
 
 *First-generation mobile platform undergoing bench development.*
@@ -28,7 +28,8 @@ These branded drawings are concept/reference graphics based on the supplied comp
   <img src="assets/top-plate-off-wiring.svg" alt="Angled rink.bot tracked platform concept with the top plate removed and wiring visible" width="720">
 </p>
 
-- [Platform overview and reference dimensions](assets/platform-overview.svg)
+- [Platform overview and reference dimensions](assets/platform-overview-branded.jpg)
+- [System wiring reference](assets/system-wiring-branded.jpg)
 - [Motor module and encoder connector guide](assets/motor-module-guide.svg)
 - [Motor reference sheet](assets/motor-reference.svg)
 
@@ -54,3 +55,11 @@ This public repository intentionally excludes proprietary measurement designs, c
 ## License
 
 No license has been selected. Unless a license is added, standard copyright rules apply and reuse is not granted.
+
+## Platform illustration
+
+<p align="center">
+  <img src="assets/rinkbot-platform-illustration.jpg" alt="Technical line illustration of the tracked rink.bot prototype platform" width="720">
+</p>
+
+*Concept illustration based on the current platform reference; not a manufacturing drawing.*
