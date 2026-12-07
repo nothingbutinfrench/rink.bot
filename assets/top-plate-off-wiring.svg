@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1800 1100" role="img" aria-labelledby="title desc">
+  <title id="title">rink.bot top-plate-off wiring concept</title>
+  <desc id="desc">Angled cutaway concept of a compact tracked robot with its top plate removed, showing a battery, controller, motor driver, twin encoder motors, and color-coded conceptual wiring.</desc>
+  <defs>
+    <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#f8fbff"/><stop offset="1" stop-color="#eaf2fa"/></linearGradient>
+    <linearGradient id="deck" x2="0" y2="1"><stop stop-color="#405b78"/><stop offset="1" stop-color="#182e47"/></linearGradient>
+    <linearGradient id="track" x2="0" y2="1"><stop stop-color="#334960"/><stop offset="1" stop-color="#152338"/></linearGradient>
+    <linearGradient id="battery" x2="0" y2="1"><stop stop-color="#445c72"/><stop offset="1" stop-color="#22384e"/></linearGradient>
+    <filter id="shadow" x="-30%" y="-40%" width="160%" height="200%"><feGaussianBlur stdDeviation="18"/></filter>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto-start-reverse"><path d="M8 0 0 4 8 8" fill="none" stroke="#3899bd" stroke-width="1.5"/></marker>
+  </defs>
+  <rect width="1800" height="1100" rx="34" fill="url(#bg)"/><path d="M0 145H1800" stroke="#ccdae8"/>
+  <text x="70" y="78" fill="#142d4b" font-family="Arial,sans-serif" font-size="38" font-weight="700">rink.bot</text><text x="73" y="115" fill="#60768e" font-family="Arial,sans-serif" font-size="15" letter-spacing="2">TOP-PLATE-OFF WIRING CONCEPT</text>
+  <rect x="1480" y="49" width="250" height="40" rx="20" fill="#fff1d7"/><text x="1605" y="75" text-anchor="middle" fill="#946219" font-family="Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="1">ILLUSTRATIVE ONLY</text>
+  <!-- shadow and tracked base in isometric perspective -->
+  <ellipse cx="900" cy="793" rx="530" ry="115" fill="#1b3550" opacity=".15" filter="url(#shadow)"/>
+  <!-- outer tracks -->
+  <g stroke="#0d1c2d" stroke-width="4">
+    <path d="M390 475 657 345Q694 327 730 344L1088 511Q1120 528 1121 563V724Q1121 756 1087 775L825 912Q790 930 753 912L393 743Q360 728 360 693V531Q360 495 390 475Z" fill="url(#track)"/>
+    <path d="M390 475 657 345Q694 327 730 344L1088 511Q1120 528 1121 563V724Q1121 756 1087 775L825 912Q790 930 753 912L393 743Q360 728 360 693V531Q360 495 390 475ZM435 511 663 402Q690 390 717 402L1041 555Q1068 568 1068 596V696Q1068 721 1040 736L812 853Q784 867 757 854L438 703Q411 690 411 663V553Q411 525 435 511Z" fill="#23384f" fill-rule="evenodd"/>
+    <path d="M965 301 1232 171Q1268 153 1305 170L1662 338Q1695 354 1695 390V551Q1695 583 1662 603L1400 740Q1366 757 1328 739L968 570Q935 554 935 519V357Q935 321 965 301Z" fill="url(#track)"/>
+    <path d="M965 301 1232 171Q1268 153 1305 170L1662 338Q1695 354 1695 390V551Q1695 583 1662 603L1400 740Q1366 757 1328 739L968 570Q935 554 935 519V357Q935 321 965 301ZM1010 337 1238 227Q1265 214 1293 227L1616 380Q1642 392 1642 420V520Q1642 548 1614 563L1387 680Q1359 694 1332 681L1013 530Q986 517 986 489V379Q986 351 1010 337Z" fill="#23384f" fill-rule="evenodd"/>
+  </g>
+  <!-- tread cleats -->
+  <g fill="none" stroke="#647a90" stroke-width="10" stroke-linecap="round" stroke-dasharray="18 18"><path d="M409 478 661 355 1088 555V724L810 906 388 705V525Z"/><path d="M984 304 1238 181 1662 381V551L1385 734 964 533V355Z"/></g>
+  <!-- rollers -->
+  <g fill="#9fb0c0" stroke="#d7e4ee" stroke-width="7"><ellipse cx="495" cy="683" rx="34" ry="50" transform="rotate(-64 495 683)"/><ellipse cx="610" cy="737" rx="34" ry="50" transform="rotate(-64 610 737)"/><ellipse cx="724" cy="790" rx="34" ry="50" transform="rotate(-64 724 790)"/><ellipse cx="1335" cy="574" rx="34" ry="50" transform="rotate(-64 1335 574)"/><ellipse cx="1450" cy="520" rx="34" ry="50" transform="rotate(-64 1450 520)"/><ellipse cx="1560" cy="464" rx="34" ry="50" transform="rotate(-64 1560 464)"/></g>
+  <!-- exposed lower chassis deck -->
+  <path d="M544 460 1003 238 1453 450 992 681Z" fill="url(#deck)" stroke="#0b2036" stroke-width="8"/>
+  <path d="M544 460 544 518 992 747 992 681Z" fill="#263f59" stroke="#0b2036" stroke-width="6"/>
+  <path d="M992 681 1453 450 1453 510 992 747Z" fill="#132b44" stroke="#0b2036" stroke-width="6"/>
+  <!-- mounting rail holes -->
+  <g fill="#b3c1cf" stroke="#12273d" stroke-width="3"><circle cx="618" cy="463" r="8"/><circle cx="737" cy="405" r="8"/><circle cx="859" cy="344" r="8"/><circle cx="1091" cy="287" r="8"/><circle cx="1215" cy="344" r="8"/><circle cx="1341" cy="404" r="8"/><circle cx="763" cy="575" r="8"/><circle cx="1000" cy="566" r="8"/><circle cx="1237" cy="446" r="8"/></g>
+  <!-- battery at rear-left -->
+  <g transform="translate(650 413)"><path d="M0 28 146 -44 275 17 129 91Z" fill="#142b41" stroke="#0d2034" stroke-width="4"/><path d="M0 28V128L129 194V91Z" fill="url(#battery)" stroke="#0d2034" stroke-width="4"/><path d="M129 91V194L275 120V17Z" fill="#1b3147" stroke="#0d2034" stroke-width="4"/><path d="M40 38 143 -13 230 28 128 80Z" fill="#263d53" stroke="#8a9caf" stroke-width="2"/><text x="138" y="47" text-anchor="middle" fill="#eff7fc" font-family="Arial,sans-serif" font-size="18" font-weight="700" transform="rotate(26 138 47)">BATTERY</text><text x="138" y="71" text-anchor="middle" fill="#83d7ef" font-family="Arial,sans-serif" font-size="13" transform="rotate(26 138 71)">REFERENCE INPUT</text></g>
+  <!-- motor driver board -->
+  <g transform="translate(1080 380)"><path d="M0 18 136 -49 267 14 131 82Z" fill="#173550" stroke="#69c6e1" stroke-width="4"/><path d="M20 22 136 -34 246 18 131 75Z" fill="#264a67" stroke="#45657f" stroke-width="2"/><rect x="78" y="5" width="92" height="44" rx="7" fill="#152a3f" stroke="#8fc8da" stroke-width="2" transform="skewY(26)"/><path d="M38 26 74 8M197 47l32-16" stroke="#cad8e4" stroke-width="9" stroke-linecap="round"/><text x="137" y="-3" text-anchor="middle" fill="#eaf7fb" font-family="Arial,sans-serif" font-size="16" font-weight="700">MOTOR DRIVER</text></g>
+  <!-- controller board front/right -->
+  <g transform="translate(955 512)"><path d="M0 12 127 -50 259 13 132 78Z" fill="#167f78" stroke="#8de2cf" stroke-width="4"/><path d="M22 14 127 -37 237 15 132 68Z" fill="#188c84" stroke="#60c9b8" stroke-width="2"/><rect x="89" y="4" width="69" height="36" rx="5" fill="#193749" stroke="#b5dbd4" stroke-width="2" transform="skewY(26)"/><g fill="#d8e8e4"><circle cx="40" cy="13" r="5"/><circle cx="57" cy="5" r="5"/><circle cx="196" cy="42" r="5"/><circle cx="214" cy="33" r="5"/></g><text x="130" y="-14" text-anchor="middle" fill="#efffff" font-family="Arial,sans-serif" font-size="16" font-weight="700">CONTROLLER</text></g>
+  <!-- encoder motors on each track -->
+  <g><path d="M592 590 676 549 759 588 675 630Z" fill="#9cabb7" stroke="#e1edf4" stroke-width="3"/><path d="M592 590V642L675 682V630Z" fill="#667c8e" stroke="#324b61" stroke-width="3"/><path d="M675 630V682L759 640V588Z" fill="#536c81" stroke="#324b61" stroke-width="3"/><text x="674" y="618" text-anchor="middle" fill="#fff" font-family="Arial,sans-serif" font-size="13" font-weight="700">M1</text></g>
+  <g><path d="M1267 456 1350 415 1434 455 1350 497Z" fill="#9cabb7" stroke="#e1edf4" stroke-width="3"/><path d="M1267 456V508L1350 549V497Z" fill="#667c8e" stroke="#324b61" stroke-width="3"/><path d="M1350 497V549L1434 507V455Z" fill="#536c81" stroke="#324b61" stroke-width="3"/><text x="1350" y="484" text-anchor="middle" fill="#fff" font-family="Arial,sans-serif" font-size="13" font-weight="700">M2</text></g>
+  <!-- wiring harnesses: power red/black, signal colors -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M786 476C880 425 936 431 1046 451S1125 449 1154 430" stroke="#ee5d59" stroke-width="8"/><path d="M781 502C884 454 953 458 1054 474S1129 473 1163 454" stroke="#26384b" stroke-width="8"/>
+    <path d="M1044 520C1016 488 1049 454 1156 433" stroke="#53c6e6" stroke-width="5"/><path d="M1055 530C1029 495 1062 465 1164 450" stroke="#b777d5" stroke-width="5"/><path d="M1066 539C1042 502 1080 475 1174 466" stroke="#f2ba55" stroke-width="5"/>
+    <path d="M1212 434C1130 492 1052 563 757 613" stroke="#ef655c" stroke-width="6"/><path d="M1222 446C1143 510 1052 583 757 629" stroke="#293b4d" stroke-width="6"/>
+    <path d="M1287 453C1188 520 1023 626 759 643" stroke="#ef655c" stroke-width="6"/><path d="M1296 466C1195 540 1022 645 758 657" stroke="#293b4d" stroke-width="6"/>
+  </g>
+  <!-- callouts -->
+  <g font-family="Arial,sans-serif"><path d="M456 348 651 407" stroke="#4ba8c8" stroke-width="2"/><circle cx="651" cy="407" r="5" fill="#4ba8c8"/><text x="310" y="344" fill="#24516d" font-size="19" font-weight="700">Battery input</text><text x="310" y="371" fill="#72869a" font-size="14">Confirm voltage + protection</text>
+    <path d="M1450 290 1324 381" stroke="#4ba8c8" stroke-width="2"/><circle cx="1324" cy="381" r="5" fill="#4ba8c8"/><text x="1464" y="278" fill="#24516d" font-size="19" font-weight="700">Motor driver</text><text x="1464" y="304" fill="#72869a" font-size="14">Outputs route to M1 / M2</text>
+    <path d="M858 830 1041 603" stroke="#4ba8c8" stroke-width="2"/><circle cx="1041" cy="603" r="5" fill="#4ba8c8"/><text x="640" y="865" fill="#24516d" font-size="19" font-weight="700">Controller + signal wiring</text><text x="640" y="891" fill="#72869a" font-size="14">Shared ground and encoder/sensor signals shown schematically</text>
+  </g>
+  <!-- legend -->
+  <g transform="translate(70 944)" font-family="Arial,sans-serif" font-size="14" fill="#506981"><rect width="1660" height="102" rx="18" fill="#fff" stroke="#d5e2ed"/><path d="M34 35h42" stroke="#ee5d59" stroke-width="6"/><text x="88" y="40">Power + (illustrative)</text><path d="M310 35h42" stroke="#26384b" stroke-width="6"/><text x="364" y="40">Ground return</text><path d="M555 35h42" stroke="#53c6e6" stroke-width="5"/><text x="609" y="40">Signal / bus</text><path d="M785 35h42" stroke="#b777d5" stroke-width="5"/><text x="839" y="40">Encoder channel</text><path d="M1050 35h42" stroke="#f2ba55" stroke-width="5"/><text x="1104" y="40">Sensor / logic</text><text x="34" y="76" fill="#8a5c18" font-size="14" font-weight="700">CONCEPT ONLY — wire paths and board placement are illustrative. Verify exact pinouts, voltage levels, fuse sizing, grounding, and emergency-stop design against selected hardware before assembly.</text></g>
+</svg>

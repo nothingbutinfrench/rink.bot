@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">rink.bot tracked platform reference</title>
+  <desc id="desc">Branded concept sheet with an isometric tracked robot platform and approximate reference dimensions. Values are not verified rink.bot specifications.</desc>
+  <defs>
+    <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#f8fbff"/><stop offset="1" stop-color="#eaf2fb"/></linearGradient>
+    <linearGradient id="deck" x2="0" y2="1"><stop stop-color="#f9fcff"/><stop offset="1" stop-color="#b9cce1"/></linearGradient>
+    <linearGradient id="body" x2="0" y2="1"><stop stop-color="#334967"/><stop offset="1" stop-color="#10243d"/></linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="180%"><feGaussianBlur stdDeviation="16"/></filter>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto-start-reverse"><path d="M8 0 0 4 8 8" fill="none" stroke="#2188ae" stroke-width="1.5"/></marker>
+  </defs>
+  <rect width="1600" height="900" rx="32" fill="url(#bg)"/>
+  <path d="M0 134H1600" stroke="#c7d7e8"/>
+  <text x="70" y="78" fill="#152d4b" font-family="Arial,sans-serif" font-size="34" font-weight="700">rink.bot</text>
+  <text x="72" y="111" fill="#5d728c" font-family="Arial,sans-serif" font-size="15" letter-spacing="2">PLATFORM REFERENCE / CONCEPT</text>
+  <rect x="1280" y="48" width="250" height="38" rx="19" fill="#dff3fa"/><text x="1405" y="73" text-anchor="middle" fill="#176d8f" font-family="Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="1">REFERENCE VALUES</text>
+  <text x="70" y="198" fill="#173454" font-family="Arial,sans-serif" font-size="22" font-weight="700">Tracked mobile base</text>
+  <text x="70" y="228" fill="#647991" font-family="Arial,sans-serif" font-size="15">Illustrative redraw from supplied reference imagery</text>
+  <!-- top and side views -->
+  <g transform="translate(60 265)">
+    <rect x="0" y="0" width="410" height="475" rx="18" fill="#fff" stroke="#d8e4ef"/>
+    <text x="28" y="42" fill="#50677f" font-family="Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="1.5">PLAN VIEW</text>
+    <rect x="114" y="98" width="180" height="300" rx="20" fill="#ecf2f8" stroke="#35516e" stroke-width="3"/>
+    <rect x="74" y="102" width="40" height="294" rx="16" fill="#162a42"/><rect x="294" y="102" width="40" height="294" rx="16" fill="#162a42"/>
+    <g fill="#94aac0"><circle cx="94" cy="124" r="9"/><circle cx="94" cy="178" r="9"/><circle cx="94" cy="232" r="9"/><circle cx="94" cy="286" r="9"/><circle cx="94" cy="340" r="9"/><circle cx="314" cy="124" r="9"/><circle cx="314" cy="178" r="9"/><circle cx="314" cy="232" r="9"/><circle cx="314" cy="286" r="9"/><circle cx="314" cy="340" r="9"/></g>
+    <path d="M140 142H268M140 192H268M140 242H268M140 292H268M140 342H268" stroke="#9fb4c9" stroke-width="8" stroke-linecap="round"/>
+    <line x1="74" y1="432" x2="334" y2="432" stroke="#2188ae" stroke-width="2" marker-start="url(#arrow)" marker-end="url(#arrow)"/><text x="204" y="459" text-anchor="middle" fill="#176d8f" font-family="Arial,sans-serif" font-size="17" font-weight="700">193 mm</text>
+    <line x1="354" y1="102" x2="354" y2="396" stroke="#2188ae" stroke-width="2" marker-start="url(#arrow)" marker-end="url(#arrow)"/><text x="378" y="250" fill="#176d8f" font-family="Arial,sans-serif" font-size="17" font-weight="700" transform="rotate(90 378 250)">273 mm</text>
+  </g>
+  <g transform="translate(500 265)">
+    <rect x="0" y="0" width="430" height="475" rx="18" fill="#fff" stroke="#d8e4ef"/>
+    <text x="28" y="42" fill="#50677f" font-family="Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="1.5">SIDE PROFILE</text>
+    <path d="M82 284H354L376 309V367H62V309Z" fill="url(#body)" stroke="#10243d" stroke-width="3"/>
+    <rect x="102" y="250" width="225" height="40" rx="6" fill="url(#deck)" stroke="#45627d" stroke-width="3"/>
+    <path d="M88 372H347" stroke="#15283e" stroke-width="38" stroke-linecap="round"/>
+    <g fill="#9fb4c9" stroke="#e5eef7" stroke-width="3"><circle cx="117" cy="372" r="22"/><circle cx="180" cy="372" r="22"/><circle cx="243" cy="372" r="22"/><circle cx="306" cy="372" r="22"/></g>
+    <line x1="393" y1="250" x2="393" y2="390" stroke="#2188ae" stroke-width="2" marker-start="url(#arrow)" marker-end="url(#arrow)"/><text x="416" y="320" fill="#176d8f" font-family="Arial,sans-serif" font-size="16" font-weight="700" transform="rotate(90 416 320)">119 mm</text>
+    <text x="205" y="438" text-anchor="middle" fill="#71859a" font-family="Arial,sans-serif" font-size="14">Approximate envelope shown</text>
+  </g>
+  <!-- isometric hero -->
+  <g transform="translate(970 285)">
+    <rect x="0" y="0" width="565" height="455" rx="18" fill="#fff" stroke="#d8e4ef"/>
+    <text x="28" y="42" fill="#50677f" font-family="Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="1.5">ISOMETRIC CONCEPT</text>
+    <ellipse cx="285" cy="340" rx="205" ry="39" fill="#213c59" opacity=".17" filter="url(#shadow)"/>
+    <path d="M114 246 283 164 455 238 286 322Z" fill="url(#deck)" stroke="#496781" stroke-width="3"/>
+    <path d="M114 246 114 286 286 369 286 322Z" fill="#9fb4ca" stroke="#496781" stroke-width="3"/>
+    <path d="M286 322 455 238 455 280 286 369Z" fill="#7890a9" stroke="#496781" stroke-width="3"/>
+    <path d="M88 247 264 163 299 177 123 263Z" fill="#142a43"/><path d="M287 322 463 238 495 250 318 338Z" fill="#142a43"/>
+    <path d="M104 273 276 191 292 200 121 284ZM304 329 477 246 489 253 317 338Z" fill="none" stroke="#879db3" stroke-width="12" stroke-dasharray="18 12"/>
+    <rect x="199" y="223" width="88" height="44" rx="6" transform="skewY(25)" fill="#224466" stroke="#80d2ed" stroke-width="2"/>
+    <path d="M217 231h54M217 242h54M217 253h31" stroke="#b9f1ff" stroke-width="3"/>
+    <circle cx="346" cy="271" r="12" fill="#69c9e7" stroke="#fff" stroke-width="3"/>
+    <path d="M346 259v-30" stroke="#42a9cf" stroke-width="5"/>
+    <text x="282" y="413" text-anchor="middle" fill="#6b7f93" font-family="Arial,sans-serif" font-size="14">Replaceable top deck shown</text>
+  </g>
+  <rect x="60" y="780" width="1480" height="64" rx="14" fill="#fff" stroke="#d7e4ef"/>
+  <circle cx="91" cy="812" r="8" fill="#28a8cc"/><text x="112" y="818" fill="#526a83" font-family="Arial,sans-serif" font-size="15">Dimensions are approximate values transcribed from the supplied product reference; they are not verified rink.bot specifications.</text>
+</svg>
