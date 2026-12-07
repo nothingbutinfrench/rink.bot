@@ -1,6 +1,6 @@
 # rink.bot
 
-Autonomous systems for ice rink operations.
+Autonomous systems for ice rink operations. Founded June 2026
 
 **Active prototyping**
 
