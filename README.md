@@ -16,6 +16,9 @@ See the <u>[development roadmap](docs/ROADMAP.md)</u> for the current focus and 
 
 ## Recent development journal
 
+- **Dec 10 — LA-02 guided stage research:** compared stage, load-cell, thermal-break and probe-holder concepts; exploratory, with supplier details still unverified. [Full entry](docs/2026-12-la02-guided-stage-journal.md) · [Research PDF](docs/rinkbot_LA-02_guided_stage_thermal_probe_research.pdf)
+
+
 - **Dec 10 — Cartridge heater research:** compared miniature heater options; research only, and supplier outreach was not confirmed sent. [Full retrospective journal](docs/journal/2026-12.md)
 - **Dec 9 — Measurement architecture:** outlined single-step and multi-step options; neither is selected or validated. [Full retrospective journal](docs/journal/2026-12.md)
 - **Dec 8 — Electrical integration:** documented missing components and connector questions; no powered motor test is confirmed. [Full retrospective journal](docs/journal/2026-12.md)
