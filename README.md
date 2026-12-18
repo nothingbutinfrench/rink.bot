@@ -21,6 +21,9 @@ See the <u>[development roadmap](docs/ROADMAP.md)</u> for the current focus and 
 
 - **Dec 10 — Cartridge heater research:** compared miniature heater options; research only, and supplier outreach was not confirmed sent. [Full retrospective journal](docs/journal/2026-12.md)
 - **Dec 9 — Measurement architecture:** outlined single-step and multi-step options; neither is selected or validated. [Full retrospective journal](docs/journal/2026-12.md)
+
+- **Dec 17 — Non-destructive ice thickness research:** reviewed rink-specific ultrasound precedents, commercial and open-hardware instrumentation, and alternatives to drilling. Research only; field accuracy and integration remain unverified. [Full entry](docs/research/2026-12-17-nondestructive-ice-thickness.md) · [1982 technical note (PDF)](docs/research/En13-6-1-82-06-eng.pdf)
+
 - **Dec 8 — Electrical integration:** documented missing components and connector questions; no powered motor test is confirmed. [Full retrospective journal](docs/journal/2026-12.md)
 
 Use [docs/JOURNAL_FORMAT.md](docs/JOURNAL_FORMAT.md) for future full entries. README updates are curated and maintained manually.
